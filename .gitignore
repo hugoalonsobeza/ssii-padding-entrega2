@@ -1,0 +1,6 @@
+# R specific files
+.Rhistory
+.Rapp.history
+.RData
+*-Ex.R
+/.Rproj.user/
