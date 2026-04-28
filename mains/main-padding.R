@@ -35,13 +35,13 @@ run_experiments <- function(filename) {
     list(name="Stoch HC", func=function(f) { stochastic.hill.climbing(f, max_iterations=50) }),
     list(name="RR HC (5)", func=function(f) { random.restart.hill.climbing(f, restarts=5, max_iterations=50) }),
     list(name="RR HC (15)", func=function(f) { random.restart.hill.climbing(f, restarts=15, max_iterations=50) }),
-    list(name="RR HC (30)", func=function(f) { random.restart.hill.climbing(f, restarts=30, max_iterations=50) })
-    #list(name="RR Stoch HC (5)", func=function(f) { stochastic.random.restart(f, restarts=5, max_iterations=50) }),
-    #list(name="RR Stoch HC (15)", func=function(f) { stochastic.random.restart(f, restarts=15, max_iterations=50) }),
-    #list(name="RR Stoch HC (30)", func=function(f) { stochastic.random.restart(f, restarts=30, max_iterations=50) }),
-    #list(name="Beam Search (3)", func=function(f) { p <- initialize.problem(f); local.beam.search(p, beams=3, max_iterations=50) }),
-    #list(name="Beam Search (5)", func=function(f) { p <- initialize.problem(f); local.beam.search(p, beams=5, max_iterations=50) }),
-    #list(name="Beam Search (10)", func=function(f) { p <- initialize.problem(f); local.beam.search(p, beams=10, max_iterations=50) })
+    list(name="RR HC (30)", func=function(f) { random.restart.hill.climbing(f, restarts=30, max_iterations=50) }),
+    list(name="RR Stoch HC (5)", func=function(f) { stochastic.random.restart(f, restarts=5, max_iterations=50) }),
+    list(name="RR Stoch HC (15)", func=function(f) { stochastic.random.restart(f, restarts=15, max_iterations=50) }),
+    list(name="RR Stoch HC (30)", func=function(f) { stochastic.random.restart(f, restarts=30, max_iterations=50) }),
+    list(name="Beam Search (3)", func=function(f) { p <- initialize.problem(f); local.beam.search(p, beams=3, max_iterations=50) }),
+    list(name="Beam Search (5)", func=function(f) { p <- initialize.problem(f); local.beam.search(p, beams=5, max_iterations=50) }),
+    list(name="Beam Search (10)", func=function(f) { p <- initialize.problem(f); local.beam.search(p, beams=10, max_iterations=50) })
   )
   
   # Ejecutar 10 veces cada algoritmo 
